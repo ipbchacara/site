@@ -4,10 +4,10 @@
 @page{size:A4;margin:0}
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:'Open Sans',sans-serif;color:#1F2A1B;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-.pagina{width:210mm;height:297mm;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;position:relative}
+.pagina{width:210mm;height:296mm;overflow:hidden;display:grid;grid-template-columns:105mm 105mm;grid-template-rows:148.5mm 147.5mm;position:relative}
 .pagina::before{content:"";position:absolute;left:105mm;top:0;bottom:0;border-left:.25mm dashed #b9ae95}
 .pagina::after{content:"";position:absolute;top:148.5mm;left:0;right:0;border-top:.25mm dashed #b9ae95}
-.ficha{padding:6mm 7mm 5mm;display:flex;flex-direction:column;overflow:hidden}
+.ficha{min-height:0;padding:6mm 7mm 4mm;display:flex;flex-direction:column;overflow:hidden}
 header{background:#F3ECDC;border-radius:2.5mm;padding:2.5mm 3mm;display:flex;align-items:center;justify-content:space-between;gap:2mm}
 .logo svg{width:30mm;height:auto;display:block}
 .evento{color:#8E2A2A;font-family:Poppins,sans-serif;text-align:right;line-height:1.1}
