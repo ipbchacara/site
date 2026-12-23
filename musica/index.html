@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ministério de Música — Presbiteriana Chácara Parreiral</title>
+<meta name="description" content="Louvor, coral, sonoplastia e multimídia: conheça o Ministério de Música da Igreja Presbiteriana Chácara Parreiral, ouça nossas playlists e veja como participar.">
+<meta name="theme-color" content="#15240F">
+<link rel="icon" type="image/png" href="/Imagens/Logos/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/site.css?v=7">
+<script src="/assets/js/site.js?v=2" defer></script>
+<style>
+  #playlists { scroll-margin-top: var(--header-h); }
+  /* Playlists do Spotify */
+  .playlists { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 8px; }
+  .playlist { display: flex; flex-direction: column; background: #fff; border: 1px solid var(--linha); border-radius: var(--raio); overflow: hidden; text-decoration: none; color: inherit; transition: transform .4s var(--ease), box-shadow .4s var(--ease); }
+  .playlist:hover { transform: translateY(-4px); box-shadow: var(--sombra); color: inherit; }
+  .playlist img { display: block; width: 100%; height: auto; aspect-ratio: 1; }
+  .playlist-texto { display: flex; flex-direction: column; flex: 1; padding: 20px 22px 22px; }
+  .playlist h3 { margin: 0 0 6px; font-family: var(--f-titulo); font-weight: 600; font-size: 1.3rem; line-height: 1.2; color: var(--videira); }
+  .playlist p { margin: 0; font-size: .95rem; color: var(--texto-suave); }
+  .playlist .mais { margin-top: auto; padding-top: 14px; font-weight: 700; font-size: .9rem; color: var(--uva); }
+  @media (max-width: 760px) {
+    .playlists { grid-template-columns: 1fr; gap: 14px; }
+    .playlist { flex-direction: row; align-items: center; }
+    .playlist img { width: 124px; flex: none; align-self: flex-start; margin: 14px 0 14px 14px; border-radius: 8px; }
+    .playlist-texto { padding: 14px 16px; }
+    .playlist h3 { font-size: 1.12rem; }
+    .playlist p { font-size: .9rem; }
+    .playlist .mais { padding-top: 8px; }
+  }
+</style>
+</head>
+<body>
+<div id="site-header"></div>
+
+<main id="conteudo">
+  <section class="pagina-topo">
+    <img class="simbolo-fundo" src="/assets/img/simbolo-branca.svg" alt="">
+    <div class="container">
+      <div class="sobretitulo"><a href="/ministerios#louvor" style="color:inherit">Ministérios</a> · Ministério de Música</div>
+      <h1>Para que toda a igreja <em>cante</em></h1>
+      <p class="lead">Louvor, coral, sonoplastia e multimídia servem juntos para que a igreja inteira cante a Deus com entendimento e de coração.</p>
+    </div>
+  </section>
+
+  <!-- POR QUE CANTAMOS -->
+  <section class="secao">
+    <div class="container duas-colunas">
+      <div class="revelar">
+        <div class="sobretitulo">Por que cantamos</div>
+        <h2>Cantamos juntos, como igreja</h2>
+        <p class="lead">No culto, adoramos a Deus ao orar, ao ouvir a sua Palavra e também ao cantar. Crianças, jovens e adultos unem a voz para louvar ao Senhor.</p>
+        <p>O canto caminha junto com as outras partes do culto: nele adoramos, confessamos, agradecemos e respondemos à Palavra. O Ministério de Música serve com alegria para que cada pessoa, inclusive quem está nos visitando, possa participar.</p>
+      </div>
+      <blockquote class="lema revelar">“Habite, ricamente, em vós a palavra de Cristo; instruí-vos e aconselhai-vos mutuamente em toda a sabedoria, louvando a Deus, com salmos, e hinos, e cânticos espirituais, com gratidão, em vosso coração.”<cite>Colossenses 3.16</cite></blockquote>
+    </div>
+  </section>
+
+  <!-- ÁREAS -->
+  <section class="secao areia" id="areas">
+    <div class="container">
+      <div class="cabeca-secao revelar">
+        <div class="sobretitulo">Quem serve</div>
+        <h2>Quatro áreas, um só serviço</h2>
+      </div>
+      <div class="grade grade-4">
+        <div class="cartao revelar"><div class="icone uva"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></div><h3>Louvor</h3><p>Vozes e instrumentos que conduzem a igreja no canto, domingo a domingo.</p></div>
+        <div class="cartao revelar"><div class="icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2M12 19v3M8 22h8"/></svg></div><h3>Coral</h3><p>Vozes reunidas para as datas especiais. Está de férias e deve voltar em 2027, com a Páscoa entre os próximos projetos.</p></div>
+        <div class="cartao revelar"><div class="icone uva"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></svg></div><h3>Sonoplastia</h3><p>Som bem cuidado, para que a Palavra e o canto cheguem com clareza a todos.</p></div>
+        <div class="cartao revelar"><div class="icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div><h3>Multimídia</h3><p>Letras e textos na projeção, para que todos acompanhem e cantem juntos.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- O QUE CANTAMOS -->
+  <section class="secao" id="repertorio">
+    <div class="container duas-colunas" style="align-items:start">
+      <div class="revelar">
+        <div class="sobretitulo">O que cantamos</div>
+        <h2>O que cantamos diz o que cremos</h2>
+        <p class="lead">Cada música é escolhida com cuidado, sempre com base naquilo que cremos.</p>
+        <p>O que cantamos no domingo volta à memória durante a semana e ajuda a formar a nossa fé. Por isso, a letra vem em primeiro lugar, tanto nos hinos do nosso hinário quanto nas canções mais recentes.</p>
+        <div class="grupo-btn" style="margin-top:20px"><a class="btn btn-contorno" href="/cremos">Em que cremos</a></div>
+      </div>
+      <div class="pilares revelar">
+        <div class="pilar"><div class="num">01</div><div><h3>Fiel à Bíblia</h3><p>A letra precisa concordar com as Escrituras e com a fé que confessamos.</p></div></div>
+        <div class="pilar"><div class="num">02</div><div><h3>Voltada para Deus</h3><p>Cantamos quem Deus é e o que ele fez por nós em Cristo.</p></div></div>
+        <div class="pilar"><div class="num">03</div><div><h3>No momento certo</h3><p>Cada música acompanha uma parte do culto, da adoração à Santa Ceia.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLAYLISTS -->
+  <section class="secao areia" id="playlists">
+    <div class="container">
+      <div class="cabeca-secao revelar" style="max-width:720px;margin-bottom:32px">
+        <div class="sobretitulo">No Spotify</div>
+        <h2>Ouça com a gente</h2>
+        <p class="lead">Leve as músicas que cantamos para casa e para o carro, e chegue no domingo já sabendo cantar.</p>
+      </div>
+      <div class="playlists">
+        <a class="playlist revelar" href="https://open.spotify.com/playlist/6qderenGBXz4RCC3W0aEj0" target="_blank" rel="noopener"><img src="/assets/img/playlists/this-is-ip-chacara-800.jpg" alt="" width="800" height="800" loading="lazy"><div class="playlist-texto"><h3>This Is IP Chácara</h3><p>O repertório dos nossos cultos, reunido em um só lugar. Um bom começo para quem está chegando.</p><span class="mais">Ouvir no Spotify →</span></div></a>
+        <a class="playlist revelar" href="https://open.spotify.com/playlist/4l3gvWrHdA2g7ae2hIkPJS" target="_blank" rel="noopener"><img src="/assets/img/playlists/depois-do-amem-800.jpg" alt="" width="800" height="800" loading="lazy"><div class="playlist-texto"><h3>Depois do Amém</h3><p>As músicas do último domingo, para continuar adorando durante a semana.</p><span class="mais">Ouvir no Spotify →</span></div></a>
+        <a class="playlist revelar" href="https://open.spotify.com/playlist/348b4t5Iod5Ft9ccNFx86V" target="_blank" rel="noopener"><img src="/assets/img/playlists/em-memoria-de-mim-800.jpg" alt="" width="800" height="800" loading="lazy"><div class="playlist-texto"><h3>Em memória de Mim</h3><p>Canções sobre a cruz e a graça, para preparar o coração para a Santa Ceia.</p><span class="mais">Ouvir no Spotify →</span></div></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARTICIPAR -->
+  <section class="secao escura" id="participar">
+    <div class="container estreito centro revelar">
+      <div class="sobretitulo">Participe</div>
+      <h2>Quer servir com a gente?</h2>
+      <p>Tudo começa com uma conversa. Queremos conhecer você, entender do que gosta e o que já sabe fazer, e ajudar a encontrar o seu lugar: na voz, em um instrumento, no coral, no som ou na projeção.</p>
+      <div class="grupo-btn" style="justify-content:center;margin-top:20px"><a class="btn btn-uva" href="/contato">Quero conversar</a></div>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+</body>
+</html>
