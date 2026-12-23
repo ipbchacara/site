@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Fundo Holyrics · Dízimos e Ofertas</title>
+<!-- Fonte do fundo de telão (1920x1080) usado no Holyrics durante o momento de dízimos e ofertas.
+     Para regerar o PNG: renderizar esta página em 1920x1080 (ver README.md desta pasta). -->
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1920px; height: 1080px; overflow: hidden; }
+  body {
+    position: relative;
+    font-family: 'Open Sans', sans-serif;
+    color: #fff;
+    background:
+      radial-gradient(ellipse 900px 700px at 38% 45%, rgba(63, 96, 5, .35), transparent 70%),
+      radial-gradient(ellipse 700px 500px at 100% 100%, rgba(201, 162, 74, .12), transparent 70%),
+      linear-gradient(160deg, #1B2E13 0%, #15240F 55%, #0F1A0B 100%);
+  }
+  /* símbolo da videira em marca d'água, atrás da área da letra */
+  .marca-dagua {
+    position: absolute; left: 560px; top: 90px; height: 900px; opacity: .045;
+  }
+  /* coluna lateral: fica fora da área da letra */
+  .lateral {
+    position: absolute; top: 0; right: 0; bottom: 0; width: 520px;
+    background: linear-gradient(180deg, rgba(10, 18, 7, .55), rgba(10, 18, 7, .75));
+    border-left: 2px solid rgba(201, 162, 74, .35);
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    padding: 60px 56px; text-align: center;
+  }
+  .sobretitulo {
+    font-size: 22px; font-weight: 700; letter-spacing: .28em; text-transform: uppercase;
+    color: #C9A24A; margin-bottom: 14px;
+  }
+  h1 {
+    font-family: 'Fraunces', serif; font-weight: 600; font-size: 64px; line-height: 1.05;
+    margin-bottom: 40px;
+  }
+  .qr {
+    background: #fff; border-radius: 26px; padding: 26px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, .45), 0 0 0 6px rgba(201, 162, 74, .5);
+  }
+  .qr img { display: block; width: 330px; height: 330px; image-rendering: pixelated; }
+  .instrucao { margin-top: 36px; font-size: 26px; line-height: 1.4; color: #DCE6D1; }
+  .instrucao strong { color: #fff; }
+  .url {
+    margin-top: 14px; font-size: 28px; font-weight: 700; color: #C9A24A; letter-spacing: .01em;
+  }
+  .versiculo {
+    margin-top: 44px; font-family: 'Fraunces', serif; font-style: italic; font-size: 23px;
+    line-height: 1.45; color: rgba(255, 255, 255, .7);
+  }
+  .versiculo span { display: block; font-family: 'Open Sans', sans-serif; font-style: normal;
+    font-size: 17px; letter-spacing: .12em; margin-top: 8px; color: rgba(255, 255, 255, .5); }
+  /* camadas animadas (no PNG estático ficam no quadro 0) */
+  .luz { position: absolute; border-radius: 50%; pointer-events: none; will-change: transform; }
+  .luz.a { width: 1100px; height: 900px; background: radial-gradient(closest-side, rgba(110, 143, 46, .30), transparent); }
+  .luz.b { width: 900px; height: 800px; background: radial-gradient(closest-side, rgba(201, 162, 74, .16), transparent); }
+  .luz.c { width: 800px; height: 700px; background: radial-gradient(closest-side, rgba(63, 96, 5, .30), transparent); }
+  .particula { position: absolute; border-radius: 50%; pointer-events: none;
+    background: radial-gradient(closest-side, rgba(255, 228, 160, .9), rgba(201, 162, 74, .35) 45%, transparent); }
+  .lateral { z-index: 2; }
+  h1 { background: linear-gradient(100deg, #fff 0%, #fff 40%, #F3DC9A 50%, #fff 60%, #fff 100%);
+    background-size: 300% 100%; background-position: var(--brilho, 100%) 0;
+    -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .logo { position: absolute; left: 64px; bottom: 52px; height: 64px; opacity: .55; }
+</style>
+</head>
+<body>
+  <div id="camada"></div>
+  <img class="marca-dagua" src="../../assets/marca/svg/simbolo-branca.svg" alt="">
+
+  <aside class="lateral">
+    <p class="sobretitulo">Contribua</p>
+    <h1>Dízimos<br>e Ofertas</h1>
+    <div class="qr"><img src="qr-pix.svg" alt="QR code para ipchacara.org/pix"></div>
+    <p class="instrucao">Aponte a câmera do celular<br>para contribuir via <strong>PIX</strong></p>
+    <p class="url">ipchacara.org/pix</p>
+    <p class="versiculo">“Deus ama a quem dá com alegria.”<span>2 CORÍNTIOS 9.7</span></p>
+  </aside>
+
+  <img class="logo" src="../../assets/marca/svg/logo-horizontal-branca.svg" alt="">
+<script>
+  // Animação em loop perfeito: quadro(t) com t de 0 a 1 (1 = volta ao início).
+  const W = 1920, H = 1080, TAU = Math.PI * 2, camada = document.getElementById('camada');
+  const luzes = [
+    { cls: 'a', cx: 520, cy: 460, rx: 260, ry: 160, fx: 1, fy: 2, f: 0 },
+    { cls: 'b', cx: 900, cy: 620, rx: 300, ry: 200, fx: 1, fy: 1, f: 2.1 },
+    { cls: 'c', cx: 300, cy: 300, rx: 220, ry: 180, fx: 2, fy: 1, f: 4.0 },
+  ].map(l => { const e = document.createElement('div'); e.className = 'luz ' + l.cls; camada.appendChild(e); return { ...l, e }; });
+  let semente = 7; const rnd = () => (semente = (semente * 16807) % 2147483647) / 2147483647;
+  const particulas = Array.from({ length: 26 }, () => {
+    const tam = 6 + rnd() * 22, e = document.createElement('div');
+    e.className = 'particula'; e.style.width = e.style.height = tam + 'px'; camada.appendChild(e);
+    return { e, x: rnd() * 1400, fase: rnd(), voltas: rnd() < .5 ? 1 : 2, osc: 20 + rnd() * 50,
+             alfa: .25 + rnd() * .5, pisca: 1 + Math.floor(rnd() * 3), fp: rnd() * TAU };
+  });
+  window.quadro = t => {
+    for (const l of luzes) {
+      const x = l.cx + l.rx * Math.sin(TAU * l.fx * t + l.f), y = l.cy + l.ry * Math.cos(TAU * l.fy * t + l.f);
+      l.e.style.transform = `translate(${x - l.e.offsetWidth / 2}px, ${y - l.e.offsetHeight / 2}px)`;
+    }
+    for (const p of particulas) {
+      const k = ((p.fase + t * p.voltas) % 1), y = H + 60 - k * (H + 120);
+      const x = p.x + p.osc * Math.sin(TAU * (k + p.fase) * 2);
+      const borda = Math.min(1, k * 6, (1 - k) * 6);
+      p.e.style.transform = `translate(${x}px, ${y}px)`;
+      p.e.style.opacity = p.alfa * borda * (0.6 + 0.4 * Math.sin(TAU * p.pisca * t + p.fp));
+    }
+    // brilho dourado atravessa o título uma vez por volta
+    const b = Math.min(1, Math.max(0, (t - .55) / .25));
+    document.body.style.setProperty('--brilho', (100 - b * 100) + '%');
+  };
+  quadro(0);
+  if (!location.hash.includes('parado')) {
+    const DUR = 20000, t0 = performance.now();
+    if (location.hash.includes('animar')) (function laco(a) { quadro(((a - t0) % DUR) / DUR); requestAnimationFrame(laco); })(t0);
+  }
+</script>
+</body>
+</html>
