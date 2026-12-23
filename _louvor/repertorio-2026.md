@@ -593,7 +593,7 @@
 
 ### 27/12
 
-- Salmo 90 (Prelúdio)
+- Salmo 90 (Abertura)
 - Sonda-me, Usa-me (Confissão)
 - Firme nas Promessas (Dízimos/Oferta)
 - Eterno Deus (Louvor)
