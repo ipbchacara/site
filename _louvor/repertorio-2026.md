@@ -12,7 +12,7 @@
 
 - **7 vezes:** Nosso Louvor
 - **5 vezes:** És o Rei Que Vem, Quebrantado
-- **4 vezes:** Ajuntamento, Bondade de Deus, É o Teu Povo, Infinitamente Mais, Logo Eu, Porque Ele Vive, Quem Nos Separará, Sinceridade, Te Agradeço, Tu És Fiel, Senhor
+- **4 vezes:** Ajuntamento, Bondade de Deus, É o Teu Povo, Infinitamente Mais, Logo Eu, Quem Nos Separará, Sinceridade, Te Agradeço, Tu És Fiel, Senhor
 
 ## Todas, em ordem alfabética
 
@@ -70,7 +70,7 @@
 | Eterno Deus | Brenton Brown e Ken Riley (autores) | 2 | 16/08, 27/12 |
 | Eu Me Alegro em Ti | Adhemar de Campos | 2 | 08/03, 18/10 |
 | Eu Te Louvarei | Emanuel Espinosa (autor) | 1 | 28/06 |
-| Eu Vou Construir | Chris Tomlin, em português | 1 | 07/06 |
+| Eu Vou Construir | Chris Tomlin, em português | 2 | 07/06, 27/12 |
 | Falar com Deus |  | 1 | 08/11 |
 | Firme nas Promessas |  | 3 | 19/07, 27/09, 27/12 |
 | Firmeza na Fé | IPB Itatiba; Ipalpha (HNC 93) | 3 | 25/01, 22/02, 05/07 |
@@ -119,7 +119,7 @@
 | Perdão e Graça |  | 1 | 13/09 |
 | Poder do Teu Amor | Diante do Trono | 2 | 16/08, 06/12 |
 | Por Todos os Dias | Projeto Sola | 1 | 30/05 |
-| Porque Ele Vive | Aline Barros | 4 | 05/04, 13/09, 20/09, 27/12 |
+| Porque Ele Vive | Aline Barros | 3 | 05/04, 13/09, 20/09 |
 | Pra Sempre |  | 1 | 13/09 |
 | Preciso de Ti | Diante do Trono | 1 | 06/09 |
 | Primeira Essência | Aline Barros | 1 | 29/11 |
@@ -598,4 +598,4 @@
 - Firme nas Promessas (Dízimos/Oferta)
 - Eterno Deus (Louvor)
 - Deus Eterno (Louvor)
-- Porque Ele Vive (Após o sermão)
+- Eu Vou Construir (Após o sermão)
