@@ -1,9 +1,9 @@
 # Repertório do louvor 2026
 
-152 músicas em 49 cultos e eventos, de 18/01 a 20/12/2026.
+154 músicas em 50 cultos e eventos, de 18/01 a 27/12/2026.
 
 - Fonte: escalas do ministério de louvor, na última versão de cada data. Mostra o que foi programado; trocas feitas na hora podem não aparecer.
-- Faltam: o culto de 27/12, a Cantata de Natal (13/12), a cantata das crianças (20/12) e os cultos de 04/01 e 11/01.
+- Faltam: a Cantata de Natal (13/12), a cantata das crianças (20/12) e os cultos de 04/01 e 11/01.
 - A confirmar: a lista do Musical de Páscoa (05/04) e a do culto da família (30/05).
 - "HNC" é o Hinário Novo Cântico. Versão em branco: não informada.
 - Dados por data, uma linha por música: `repertorio-2026.csv`. Ao corrigir algo, atualize os dois arquivos.
@@ -12,7 +12,7 @@
 
 - **7 vezes:** Nosso Louvor
 - **5 vezes:** És o Rei Que Vem, Quebrantado
-- **4 vezes:** Ajuntamento, Bondade de Deus, É o Teu Povo, Infinitamente Mais, Logo Eu, Quem Nos Separará, Sinceridade, Te Agradeço, Tu És Fiel, Senhor
+- **4 vezes:** Ajuntamento, Bondade de Deus, É o Teu Povo, Infinitamente Mais, Logo Eu, Porque Ele Vive, Quem Nos Separará, Sinceridade, Te Agradeço, Tu És Fiel, Senhor
 
 ## Todas, em ordem alfabética
 
@@ -56,6 +56,7 @@
 | Cristo, Esperança na Vida e na Morte |  | 1 | 02/08 |
 | Da Vida, o Melhor | Projeto Sola | 1 | 30/05 |
 | Descansarei | Etiene Pires | 2 | 26/07, 18/10 |
+| Deus Eterno | Oficina G3 | 1 | 27/12 |
 | Deus, Somente Deus |  | 2 | 09/08, 29/11 |
 | Diante da Cruz | Aline Barros | 2 | 05/07, 06/12 |
 | Digno É o Senhor | Aline Barros | 2 | 01/03, 06/09 |
@@ -66,12 +67,12 @@
 | Em Espírito, em Verdade | Arieta Magrini | 3 | 29/03, 28/06, 01/11 |
 | Entrega | Vineyard | 1 | 08/11 |
 | És o Rei Que Vem | Ipalpha | 5 | 15/02, 12/04, 17/05, 02/08, 27/09 |
-| Eterno Deus | Brenton Brown e Ken Riley (autores) | 1 | 16/08 |
+| Eterno Deus | Brenton Brown e Ken Riley (autores) | 2 | 16/08, 27/12 |
 | Eu Me Alegro em Ti | Adhemar de Campos | 2 | 08/03, 18/10 |
 | Eu Te Louvarei | Emanuel Espinosa (autor) | 1 | 28/06 |
 | Eu Vou Construir | Chris Tomlin, em português | 1 | 07/06 |
 | Falar com Deus |  | 1 | 08/11 |
-| Firme nas Promessas |  | 2 | 19/07, 27/09 |
+| Firme nas Promessas |  | 3 | 19/07, 27/09, 27/12 |
 | Firmeza na Fé | IPB Itatiba; Ipalpha (HNC 93) | 3 | 25/01, 22/02, 05/07 |
 | Fome | Vineyard | 2 | 10/05, 12/07 |
 | Graças Dou |  | 1 | 22/11 |
@@ -118,7 +119,7 @@
 | Perdão e Graça |  | 1 | 13/09 |
 | Poder do Teu Amor | Diante do Trono | 2 | 16/08, 06/12 |
 | Por Todos os Dias | Projeto Sola | 1 | 30/05 |
-| Porque Ele Vive | Aline Barros | 3 | 05/04, 13/09, 20/09 |
+| Porque Ele Vive | Aline Barros | 4 | 05/04, 13/09, 20/09, 27/12 |
 | Pra Sempre |  | 1 | 13/09 |
 | Preciso de Ti | Diante do Trono | 1 | 06/09 |
 | Primeira Essência | Aline Barros | 1 | 29/11 |
@@ -137,6 +138,7 @@
 | Renova-me | Aline Barros | 3 | 01/03, 12/07, 11/10 |
 | Rompendo em Fé | Corinhos Evangélicos (Cifra Club) | 3 | 18/01, 14/06, 29/11 |
 | Rude Cruz | Hinário Novo Cântico | 1 | 21/06 |
+| Salmo 90 | Diante do Trono | 1 | 27/12 |
 | Salvador Maravilhoso |  | 1 | 25/10 |
 | Se Não For pra Te Adorar | Fernandinho | 2 | 26/07, 08/11 |
 | Segurança e Alegria | Novo Canto (HNC 144) | 2 | 26/04, 13/09 |
@@ -145,7 +147,7 @@
 | Seu Nome É |  | 1 | 25/10 |
 | Sinceridade | Ipalpha / Novo Canto (HNC 74) | 4 | 22/03, 10/05, 30/08, 18/10 |
 | Só em Ti | Novo Canto | 1 | 22/03 |
-| Sonda-me, Usa-me |  | 1 | 04/10 |
+| Sonda-me, Usa-me |  | 2 | 04/10, 27/12 |
 | Sossegai | Paulo César Baruk (HNC 254) | 1 | 31/05 |
 | Te Agradeço | Diante do Trono | 4 | 15/03, 23/08, 20/09, 29/11 |
 | Teu Trabalho É Descansar em Mim |  | 1 | 27/09 |
@@ -588,3 +590,12 @@
 - Ele É Exaltado (Dízimos/Oferta)
 - Quem Nos Separará (Louvor)
 - Jesus Cristo Mudou Meu Viver (Após o sermão)
+
+### 27/12
+
+- Salmo 90 (Prelúdio)
+- Sonda-me, Usa-me (Confissão)
+- Firme nas Promessas (Dízimos/Oferta)
+- Eterno Deus (Louvor)
+- Deus Eterno (Louvor)
+- Porque Ele Vive (Após o sermão)
