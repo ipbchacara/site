@@ -11,6 +11,7 @@ Site institucional publicado em **https://ipchacara.org** pelo GitHub Pages.
 | `/sobre`       | `sobre/index.html`         | Propósito e IPB (história e liderança estão em `_rascunhos/`) |
 | `/cremos`      | `cremos/index.html`        | Confissão de fé, Cinco Solas, Westminster |
 | `/ministerios` | `ministerios/index.html`   | EBD, oração, sociedades, música, serviço |
+| `/musica`      | `musica/index.html`        | Ministério de Música: áreas, repertório, playlists do Spotify e como participar |
 | `/sociedades/ucp` … `/uph` | `sociedades/*/index.html` | Uma página por sociedade interna (história, propósito, lema) |
 | `/eventos`     | `eventos/index.html`       | Agenda (semana e mês) |
 | `/visitante`   | `visitante/index.html`     | Cadastro de visitantes (grava na planilha via Google Apps Script) |
