@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Cartão do sabonete para visitantes</title>
+<!-- Cartão 50 x 90 mm (+3 mm de sangria). ?folha=1 monta 9 por A4. Exportar: node exportar.js -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Open+Sans:wght@400;600;700&display=block">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{-webkit-print-color-adjust:exact;print-color-adjust:exact;color:#253D1B;font-family:'Open Sans',sans-serif}
+.face{position:relative;width:56mm;height:96mm;background:#F7F3EA;overflow:hidden;break-after:page}
+.area{position:absolute;inset:3mm;padding:12mm 5mm 5mm;display:flex;flex-direction:column}
+.aneis{position:absolute;left:50%;top:32mm;width:92mm;height:92mm;transform:translate(-50%,-50%)}
+.frente .area{align-items:center;text-align:center}
+.simb{height:25mm;display:block}
+h1{font:600 18pt/1.08 Fraunces,serif;letter-spacing:-.01em;margin-top:4.5mm}
+h1 em{font-weight:400;color:#BE1E2D}
+.msg{font:400 9pt/1.35 Fraunces,serif;margin-top:3mm}
+.ref{font-size:6.5pt;font-weight:700;color:#BE1E2D;margin-top:1.2mm}
+.nome{margin-top:auto;font-size:6pt;font-weight:600;line-height:1.4}
+.verso .area{padding-top:11.5mm}
+.logo{width:33mm;display:block;margin:0 auto 3mm}
+.campo{font-size:6.5pt;font-weight:700;line-height:1;border-bottom:.2mm solid #A9AE97;height:5.6mm;display:flex;align-items:flex-end;padding-bottom:.8mm}
+.vazia{height:4.8mm}
+.dupla{display:flex;gap:3mm}.dupla>*{flex:1}
+.aviso{margin-top:auto;font-size:6pt;line-height:1.4;text-align:center}
+.aviso b{color:#BE1E2D}
+.site{font-size:6.5pt;font-weight:700;text-align:center;margin-top:1.4mm;color:#3F6005}
+.a4{position:relative;width:210mm;height:297mm;break-after:page;overflow:hidden}
+.cel{position:absolute;width:50mm;height:90mm;overflow:hidden}.cel .face{position:absolute;left:-3mm;top:-3mm}
+.corte{position:absolute;background:#555}
+</style></head><body>
+<section class="face frente">
+ <svg class="aneis" viewBox="0 0 92 92" fill="none" stroke="#C9A24A" stroke-opacity=".28" stroke-width=".25"><clipPath id="topo"><path d="M0 0H92V46H0z"/></clipPath><g clip-path="url(#topo)"><circle cx="46" cy="46" r="25"/><circle cx="46" cy="46" r="32"/><circle cx="46" cy="46" r="39"/></g></svg>
+ <div class="area">
+  <img class="simb" src="../../assets/img/simbolo-colorida.svg" alt="">
+  <h1>Que bom<br>ter você<br><em>conosco!</em></h1>
+  <p class="msg">Que o bom perfume de Cristo acompanhe você.</p>
+  <p class="ref">2 Coríntios 2.15</p>
+  <p class="nome">Igreja Presbiteriana<br>Chácara Parreiral</p>
+ </div>
+</section>
+<section class="face verso"><div class="area">
+  <img class="logo" src="../../assets/img/logo-horizontal-colorida.svg" alt="">
+  <div class="campo">Fragrância:</div>
+  <div class="campo">Peso:</div>
+  <div class="campo">Ingredientes:</div><div class="campo vazia"></div><div class="campo vazia"></div>
+  <div class="dupla"><div class="campo">Lote:</div><div class="campo">Validade:</div></div>
+  <div class="campo">Fabricante:</div><div class="campo vazia"></div>
+  <p class="aviso"><b>Não comestível.</b> Uso externo.<br>Mantenha longe de crianças pequenas.</p>
+  <p class="site">ipchacara.org</p>
+</div></section>
+<script>
+if(new URLSearchParams(location.search).get('folha')){
+ const f=[...document.querySelectorAll('.face')];document.body.innerHTML='';
+ f.forEach(face=>{const p=document.createElement('div');p.className='a4';
+  for(let i=0;i<9;i++){const c=document.createElement('div');c.className='cel';c.style.left=30+50*(i%3)+'mm';c.style.top=13.5+90*Math.floor(i/3)+'mm';c.append(face.cloneNode(true));p.append(c)}
+  const m=(l,t,w,h)=>{const d=document.createElement('i');d.className='corte';d.style.cssText=`left:${l}mm;top:${t}mm;width:${w}mm;height:${h}mm`;p.append(d)};
+  for(let i=0;i<4;i++){m(29.95+50*i,6,.1,5);m(29.95+50*i,286,.1,5);m(22,13.45+90*i,5,.1);m(183,13.45+90*i,5,.1)}
+  document.body.append(p)});
+}
+</script></body></html>
