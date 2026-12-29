@@ -14,15 +14,17 @@
 <script src="/assets/js/site.js?v=2" defer></script>
 <style>
   #playlists { scroll-margin-top: var(--header-h); }
-  /* Playlists do Spotify */
+  /* Playlists do Spotify e do YouTube Music */
   .playlists { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 8px; }
-  .playlist { display: flex; flex-direction: column; background: #fff; border: 1px solid var(--linha); border-radius: var(--raio); overflow: hidden; text-decoration: none; color: inherit; transition: transform .4s var(--ease), box-shadow .4s var(--ease); }
-  .playlist:hover { transform: translateY(-4px); box-shadow: var(--sombra); color: inherit; }
+  .playlist { display: flex; flex-direction: column; background: #fff; border: 1px solid var(--linha); border-radius: var(--raio); overflow: hidden; transition: transform .4s var(--ease), box-shadow .4s var(--ease); }
+  .playlist:hover { transform: translateY(-4px); box-shadow: var(--sombra); }
   .playlist img { display: block; width: 100%; height: auto; aspect-ratio: 1; }
   .playlist-texto { display: flex; flex-direction: column; flex: 1; padding: 20px 22px 22px; }
   .playlist h3 { margin: 0 0 6px; font-family: var(--f-titulo); font-weight: 600; font-size: 1.3rem; line-height: 1.2; color: var(--videira); }
   .playlist p { margin: 0; font-size: .95rem; color: var(--texto-suave); }
-  .playlist .mais { margin-top: auto; padding-top: 14px; font-weight: 700; font-size: .9rem; color: var(--uva); }
+  .playlist .ouvir { display: flex; flex-wrap: wrap; gap: 0 18px; margin-top: auto; padding-top: 10px; }
+  .playlist .ouvir a { padding: 4px 0; font-weight: 700; font-size: .9rem; color: var(--uva); text-decoration: none; }
+  .playlist .ouvir a:hover { text-decoration: underline; }
   @media (max-width: 760px) {
     .playlists { grid-template-columns: 1fr; gap: 14px; }
     .playlist { flex-direction: row; align-items: center; }
@@ -30,7 +32,7 @@
     .playlist-texto { padding: 14px 16px; }
     .playlist h3 { font-size: 1.12rem; }
     .playlist p { font-size: .9rem; }
-    .playlist .mais { padding-top: 8px; }
+    .playlist .ouvir { padding-top: 4px; }
   }
 </style>
 </head>
@@ -98,14 +100,14 @@
   <section class="secao areia" id="playlists">
     <div class="container">
       <div class="cabeca-secao revelar" style="max-width:720px;margin-bottom:32px">
-        <div class="sobretitulo">No Spotify</div>
+        <div class="sobretitulo">No Spotify e no YouTube Music</div>
         <h2>Ouça com a gente</h2>
         <p class="lead">Leve as músicas que cantamos para casa e para o carro, e chegue no domingo já sabendo cantar.</p>
       </div>
       <div class="playlists">
-        <a class="playlist revelar" href="https://open.spotify.com/playlist/6qderenGBXz4RCC3W0aEj0" target="_blank" rel="noopener"><img src="/assets/img/playlists/this-is-ip-chacara-800.jpg" alt="" width="800" height="800" loading="lazy"><div class="playlist-texto"><h3>This Is IP Chácara</h3><p>O repertório dos nossos cultos, reunido em um só lugar. Um bom começo para quem está chegando.</p><span class="mais">Ouvir no Spotify →</span></div></a>
-        <a class="playlist revelar" href="https://open.spotify.com/playlist/4l3gvWrHdA2g7ae2hIkPJS" target="_blank" rel="noopener"><img src="/assets/img/playlists/depois-do-amem-800.jpg" alt="" width="800" height="800" loading="lazy"><div class="playlist-texto"><h3>Depois do Amém</h3><p>As músicas do último domingo, para continuar adorando durante a semana.</p><span class="mais">Ouvir no Spotify →</span></div></a>
-        <a class="playlist revelar" href="https://open.spotify.com/playlist/348b4t5Iod5Ft9ccNFx86V" target="_blank" rel="noopener"><img src="/assets/img/playlists/em-memoria-de-mim-800.jpg" alt="" width="800" height="800" loading="lazy"><div class="playlist-texto"><h3>Em memória de Mim</h3><p>Canções sobre a cruz e a graça, para preparar o coração para a Santa Ceia.</p><span class="mais">Ouvir no Spotify →</span></div></a>
+        <div class="playlist revelar"><img src="/assets/img/playlists/this-is-ip-chacara-800.jpg" alt="" width="800" height="800" loading="lazy"><div class="playlist-texto"><h3>This Is IP Chácara</h3><p>O repertório dos nossos cultos, reunido em um só lugar. Um bom começo para quem está chegando.</p><div class="ouvir"><a href="https://open.spotify.com/playlist/6qderenGBXz4RCC3W0aEj0" target="_blank" rel="noopener" aria-label="Ouvir This Is IP Chácara no Spotify">Spotify →</a></div></div></div>
+        <div class="playlist revelar"><img src="/assets/img/playlists/depois-do-amem-800.jpg" alt="" width="800" height="800" loading="lazy"><div class="playlist-texto"><h3>Depois do Amém</h3><p>As músicas do último domingo, para continuar adorando durante a semana.</p><div class="ouvir"><a href="https://open.spotify.com/playlist/4l3gvWrHdA2g7ae2hIkPJS" target="_blank" rel="noopener" aria-label="Ouvir Depois do Amém no Spotify">Spotify →</a></div></div></div>
+        <div class="playlist revelar"><img src="/assets/img/playlists/em-memoria-de-mim-800.jpg" alt="" width="800" height="800" loading="lazy"><div class="playlist-texto"><h3>Em memória de Mim</h3><p>Canções sobre a cruz e a graça, para preparar o coração para a Santa Ceia.</p><div class="ouvir"><a href="https://open.spotify.com/playlist/348b4t5Iod5Ft9ccNFx86V" target="_blank" rel="noopener" aria-label="Ouvir Em memória de Mim no Spotify">Spotify →</a><a href="https://music.youtube.com/playlist?list=PLVjF-twLt-mQ" target="_blank" rel="noopener" aria-label="Ouvir Em memória de Mim no YouTube Music">YouTube Music →</a></div></div></div>
       </div>
     </div>
   </section>
