@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Ano Novo 2027</title>
+<!--
+  Conceito: 365 manhãs. Cada meio-sol pequeno é uma manhã de 2026 (são exatamente 365);
+  juntos, formam os raios do sol de 2027. Texto: Lamentações 3.22-23 (ARA).
+  Formatos: arte.html (1080×1350, grupo) e arte.html?status (1080×1920, Status/Stories).
+  Para refazer os PNGs: node _comunicacao/ano-novo-2027/exportar.js
+-->
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  body { margin: 0; background: #15240F; }
+  #arte { position: relative; width: 1080px; height: 1350px; overflow: hidden; background: #15240F; color: #F7F3EA; }
+  #arte > * { position: absolute; margin: 0; }
+  svg.sol { left: 0; top: 0; }
+  .logo { left: 72px; top: 64px; height: 84px; }
+  h1 { left: 72px; top: 196px; font: 400 104px/1.0 'Fraunces', serif; letter-spacing: -.03em; }
+  h1 em { color: #E3BC5F; font-weight: 400; }
+  .verso { left: 72px; right: 72px; top: 1158px; text-align: center; font: 400 33px/1.38 'Fraunces', serif; }
+  .ref { left: 0; right: 0; top: 1268px; text-align: center; font: 600 24px/1 'Open Sans', sans-serif; color: #E3BC5F; }
+  .status #arte { height: 1920px; }
+  .status .logo { top: 230px; }
+  .status h1 { top: 390px; font-size: 116px; }
+  .status .verso { top: 1475px; font-size: 38px; }
+  .status .ref { top: 1610px; font-size: 27px; }
+</style>
+</head>
+<body>
+<div id="arte">
+  <svg class="sol" width="1080" height="1920" aria-hidden="true"></svg>
+  <img class="logo" src="../../assets/marca/svg/logo-horizontal-branca.svg" alt="Presbiteriana Chácara Parreiral">
+  <h1>365 manhãs de<br>misericórdia.<br><em>E amanhã tem mais.</em></h1>
+  <p class="verso">“As suas misericórdias não têm fim; renovam-se<br>cada manhã. Grande é a tua fidelidade.”</p>
+  <p class="ref">Lamentações 3.22–23</p>
+</div>
+<script>
+  const status = location.search.includes('status');
+  if (status) document.body.className = 'status';
+  const cx = 540, cy = status ? 1400 : 1100, R0 = 216, R1 = status ? 500 : 482, N = 10, TOTAL = 365;
+  const raios = Array.from({ length: N }, (_, i) => R0 + (R1 - R0) * i / (N - 1));
+  const soma = raios.reduce((a, b) => a + b);
+  const qtd = raios.map(r => Math.round(TOTAL * r / soma));
+  qtd[N - 1] += TOTAL - qtd.reduce((a, b) => a + b);
+  const mix = (a, b, t) => a.map((v, i) => Math.round(v + (b[i] - v) * t));
+  let s = '';
+  raios.forEach((r, i) => {
+    const t = i / (N - 1), m = 10.5;
+    const cor = t < .45 ? mix([244, 208, 120], [201, 162, 74], t / .45) : mix([201, 162, 74], [74, 104, 48], (t - .45) / .55);
+    const margem = 11 / r; // folga até o horizonte
+    for (let k = 0; k < qtd[i]; k++) {
+      const a = Math.PI + margem + (Math.PI - 2 * margem) * k / (qtd[i] - 1);
+      const x = cx + r * Math.cos(a), y = cy + r * Math.sin(a), g = a * 180 / Math.PI + 90;
+      s += `<path class="m" transform="translate(${x.toFixed(2)} ${y.toFixed(2)}) rotate(${g.toFixed(2)})" d="M${-m} ${m / 2}A${m} ${m} 0 0 1 ${m} ${m / 2}Z" fill="rgb(${cor})"/>`;
+    }
+  });
+  s += `<path d="M${cx - 184} ${cy}A184 184 0 0 1 ${cx + 184} ${cy}Z" fill="#F4D078"/>`;
+  s += `<text x="${cx}" y="${cy - 40}" text-anchor="middle" font-family="Fraunces" font-size="112" font-weight="500" letter-spacing="-3" fill="#15240F">2027</text>`;
+  s += `<rect x="0" y="${cy}" width="1080" height="3" fill="#F4D078"/>`;
+  document.querySelector('.sol').innerHTML = s;
+</script>
+</body>
+</html>
