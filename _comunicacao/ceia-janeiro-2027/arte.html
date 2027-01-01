@@ -8,27 +8,32 @@
 <style>
   body { margin: 0; }
   .arte { position: relative; width: 1080px; height: 1350px; overflow: hidden; color: #F9EBD2; font-family: 'Open Sans', sans-serif;
-    background: url(veu-sem-texto.jpg) -240px 0 / 1350px 1350px; }
-  .arte > * { position: absolute; left: 76px; margin: 0; }
-  .logo { top: 76px; height: 92px; }
-  h1 { top: 222px; font: 600 118px/1 'Fraunces', serif; font-variation-settings: 'opsz' 144; letter-spacing: -.02em; }
-  .quando { top: 842px; font: 600 62px/1.1 'Fraunces', serif; font-variation-settings: 'opsz' 144; letter-spacing: -.01em; }
-  .hora { top: 922px; font-size: 34px; font-weight: 600; }
-  .lista { top: 1094px; display: flex; align-items: center; gap: 28px; }
-  .lista img { width: 180px; height: 180px; border-radius: 8px; box-shadow: 0 8px 28px rgba(20,0,12,.55); }
-  .lista p { margin: 0; font-size: 27px; line-height: 1.4; }
-  .lista strong { display: block; margin: 4px 0 6px; font: 600 44px/1.1 'Fraunces', serif; font-variation-settings: 'opsz' 144; }
+    background: url(veu-sem-texto.jpg) -470px 0 / 1700px 1700px; }
+  .arte > * { position: absolute; left: 70px; margin: 0; }
+  .logo { top: 64px; height: 78px; }
+  h1, .data, .ouvir strong { font-family: 'Fraunces', serif; font-weight: 600; font-variation-settings: 'opsz' 144; letter-spacing: -.02em; }
+  h1 { top: 190px; font-size: 140px; line-height: .98; white-space: nowrap; }
+  h1 em { font-style: normal; color: #F0BE72; }
+  /* a data fica tecida entre as listras do véu */
+  .quando { top: 822px; height: 124px; display: flex; align-items: center; gap: 26px; white-space: nowrap; }
+  .data { font-size: 114px; line-height: 1; }
+  .quando p { margin: 0; font-size: 33px; line-height: 1.25; font-weight: 700; }
+  .antes { top: 1040px; font-size: 32px; font-weight: 600; }
+  .ouvir { top: 1100px; width: 640px; box-sizing: border-box; padding: 24px 28px; display: flex; align-items: center; gap: 24px; background: #F9EBD2; color: #4A1232; border-radius: 14px; }
+  .ouvir svg { width: 92px; flex: none; }
+  .ouvir strong { display: block; font-size: 46px; line-height: 1.05; }
+  .ouvir span { display: block; margin-top: 8px; font-size: 25px; font-weight: 600; }
 </style>
 </head>
 <body>
 <div class="arte">
   <img class="logo" src="../../assets/marca/svg/logo-horizontal-branca.svg" alt="Presbiteriana Chácara Parreiral">
-  <h1>A primeira<br>Ceia do ano</h1>
-  <p class="quando">Domingo, 3 de janeiro</p>
-  <p class="hora">Culto às 19h30</p>
-  <div class="lista">
-    <img src="../../assets/img/playlists/em-memoria-de-mim-800.jpg" alt="">
-    <p>Para preparar o coração:<strong>Em memória de Mim</strong>Playlist no Spotify e no YouTube Music</p>
+  <h1>Comece<br>o ano <em>à mesa<br>do Senhor</em></h1>
+  <div class="quando"><div class="data">03/01</div><p>Domingo, 19h30<br>Culto com Santa Ceia</p></div>
+  <p class="antes">Prepare o coração antes de vir:</p>
+  <div class="ouvir">
+    <svg viewBox="0 0 92 92"><circle cx="46" cy="46" r="46" fill="#4A1232"/><path d="M36 27v38l31-19z" fill="#F9EBD2"/></svg>
+    <div><strong>Ouça a playlist<br>Em memória de Mim</strong><span>Toque no link da mensagem</span></div>
   </div>
 </div>
 </body>
